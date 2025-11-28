@@ -1,0 +1,2 @@
+1;Comprar;Sabonete;True;
+2;Ligar;Tia Maria;False;
