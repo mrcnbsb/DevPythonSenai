@@ -1,5 +1,5 @@
-from funcoes_arquivo import salvar_tarefas_em_arquivo
-from funcoes_excluir import deletar_tarefa
+from app.funcoes_arquivo import salvar_tarefas_em_arquivo
+from app.funcoes_excluir import deletar_tarefa
 
 def marcar_concluida(id_tarefa_concluir, tarefas):
     for tarefa in tarefas:

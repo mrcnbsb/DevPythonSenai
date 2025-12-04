@@ -1,7 +1,8 @@
-from funcoes_arquivo import salvar_tarefas_em_arquivo
-from funcoes_configuracao import exibir_opcao_invalida
+from app.funcoes_arquivo import salvar_tarefas_em_arquivo
+from app.funcoes_configuracao import exibir_opcao_invalida
 
 def deletar_tarefa(id_tarefa_deletar, tarefas):
+    """Recebe o id da tarefa a ser deletada e a lista de tarefas e a remove"""
     deletou = False
     for tarefa in tarefas:
         if tarefa["id"] == id_tarefa_deletar:            
